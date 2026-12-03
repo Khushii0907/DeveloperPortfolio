@@ -1,0 +1,23 @@
+==========================================
+        SYSTEM INFORMATION REPORT         
+==========================================
+Name: Khushi | Roll No: 2601730074
+Date: Thu Dec  3 12:54:05 UTC 2026
+
+--- CPU Information ---
+CPU(s):                                  12
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+NUMA node0 CPU(s):                       0-11
+
+--- Memory Information (Total & Used) ---
+total used free
+Mem: 15Gi 598Mi
+
+--- Top 3 Processes by CPU Usage ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          92  0.0  0.0  34916 12180 ?        Ss   11:35   0:01 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.0  24184 15468 ?        Ss   11:35   0:00 /sbin/init
+khushi       476  0.0  0.0   6268  5540 pts/0    Ss   11:38   0:00 -bash
+
+==========================================
+Report generated successfully.
