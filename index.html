@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi | Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    header h1 { font-size: 2rem; color: #f8fafc; }
+    header p { color: #94a3b8; margin-top: 0.4rem; }
+    section {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      color: #38bdf8;
+      margin-bottom: 0.9rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+    }
+    .badges li {
+      background: #0f172a;
+      border: 1px solid #475569;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .card {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h3 { color: #f8fafc; margin-bottom: 0.4rem; }
+    .card p { color: #cbd5e1; margin-bottom: 0.8rem; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Khushi</h1>
+      <p><strong>University:</strong> [Your University Name] &nbsp;|&nbsp; <strong>Batch:</strong> B.Tech CSE (AI &amp; ML), 2026–2030 (Semester 1)</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year B.Tech CSE (AI &amp; ML) student building strong foundations in Linux,
+        shell automation, Git/GitHub workflows, REST APIs, and web development. I enjoy turning
+        step-by-step technical exercises into clean, documented projects.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="badges">
+        <li>Linux / WSL2</li>
+        <li>Bash Scripting</li>
+        <li>Git &amp; GitHub</li>
+        <li>REST APIs (curl, jq)</li>
+        <li>Python</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>DeveloperPortfolio</h3>
+        <p>
+          Capstone repository covering Linux system tasks, Bash automation scripts (<code>sysinfo.sh</code>
+          and <code>backup.sh</code>), REST API data fetching and summarization, technical resume,
+          learning roadmap, and this GitHub Pages portfolio site.
+        </p>
+        <a href="https://github.com/Khushii10907/DeveloperPortfolio" target="_blank" rel="noopener noreferrer">
+          View DeveloperPortfolio on GitHub →
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="https://github.com/Khushii10907" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a href="[Your LinkedIn Profile URL]" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
